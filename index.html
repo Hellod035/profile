@@ -23,8 +23,7 @@
       <div class="bio">
         <p>
           I am a fourth-year PhD student at Harbin Institute of Technology,
-          advised by Prof. Zongwu Xie. My research focuses on humanoid learning, spanning perception, locomotion, and manipulation in the real world.
-        </p>
+          advised by Prof. Zongwu Xie. My research focuses on humanoid learning, spanning perception, locomotion, and manipulation in the real world. Previously, I worked as a research engineer at HONOR Robotics.</p>
         <p><em>I work toward a future where humanoid robots understand the world, learn from experience, and work alongside people.</em></p>
       </div>
       <p class="links">
@@ -101,7 +100,14 @@
   <!-- ============ industry projects ============ -->
   <section id="projects">
     <h2>Industry Projects</h2>
-    <div class="pub">
+    <div class="section-controls" hidden>
+      <div class="section-filters" role="group" aria-label="Filter industry projects by company">
+        <button type="button" class="filter-button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-button" data-filter="honor" aria-pressed="false">HONOR</button>
+      </div>
+      <p class="filter-status" role="status"></p>
+    </div>
+    <div class="pub" data-category="honor">
       <div class="pub-thumb"><video muted loop playsinline preload="none" data-src="assets/videos/sprint100_start.mp4"></video></div>
       <div class="pub-body">
         <span class="pub-title">Human 100&nbsp;m, 400&nbsp;m and 1500&nbsp;m records broken at the 2026 World Humanoid Robot Games</span>
@@ -116,7 +122,7 @@
       </div>
     </div>
 
-    <div class="pub">
+    <div class="pub" data-category="honor">
       <div class="pub-thumb"><video muted loop playsinline preload="none" data-src="assets/videos/halfmarathon_finish.mp4"></video></div>
       <div class="pub-body">
         <span class="pub-title">Champion of the 2026 Beijing E-Town Humanoid Robot Half-Marathon</span>
@@ -132,7 +138,7 @@
       </div>
     </div>
 
-    <div class="pub">
+    <div class="pub" data-category="honor">
       <div class="pub-thumb"><video muted loop playsinline preload="none" data-src="assets/videos/stairfilm_clip.mp4"></video></div>
       <div class="pub-body">
         <span class="pub-title">Perception-driven terrain traversal in an official HONOR film</span>
@@ -144,7 +150,7 @@
       </div>
     </div>
 
-    <div class="pub">
+    <div class="pub" data-category="honor">
       <div class="pub-thumb"><img src="assets/images/mwc_dance.jpg" alt="HONOR humanoid robot dancing on the MWC 2026 stage"></div>
       <div class="pub-body">
         <span class="pub-title">HONOR's first humanoid robot unveiled at MWC 2026, Barcelona</span>
@@ -162,9 +168,19 @@
   <!-- ============ publications ============ -->
   <section id="publications">
     <h2>Publications</h2>
+    <div class="section-controls" hidden>
+      <div class="section-filters" role="group" aria-label="Filter publications by research area">
+        <button type="button" class="filter-button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-button" data-filter="locomotion" aria-pressed="false">Locomotion</button>
+        <button type="button" class="filter-button" data-filter="manipulation" aria-pressed="false">Manipulation</button>
+        <button type="button" class="filter-button" data-filter="motion-planning" aria-pressed="false">Motion Planning</button>
+        <button type="button" class="filter-button" data-filter="motion-tracking" aria-pressed="false">Motion Tracking</button>
+      </div>
+      <p class="filter-status" role="status"></p>
+    </div>
 
     <!-- ---- MotionChallenge ---- -->
-    <div class="pub" id="pub-motionchallenge">
+    <div class="pub" id="pub-motionchallenge" data-category="motion-tracking">
       <div class="pub-thumb"><a href="assets/images/motionchallenge-leaderboard.png"><img class="benchmark-preview" src="assets/images/motionchallenge-leaderboard.png" alt="MotionChallenge leaderboard showing motion-tracking results" loading="lazy"></a></div>
       <div class="pub-body">
         <a class="pub-title" href="https://motionchallenge-project.github.io/motionchallenge/">MotionChallenge: An Open, Reproducible Benchmark for Humanoid Motion Tracking</a>
@@ -175,7 +191,7 @@
     </div>
 
     <!-- ---- EATR-Stereo ---- -->
-    <div class="pub">
+    <div class="pub" data-category="manipulation">
       <div class="pub-thumb"><img src="assets/images/eatr_fig1.jpg" alt="EATR-Stereo"></div>
       <div class="pub-body">
         <a class="pub-title" href="https://arxiv.org/abs/2608.17453">EATR-Stereo: Embodiment-Aware Token Routing of Paired Stereo Evidence for Humanoid Vision-Language-Action Control</a>
@@ -192,7 +208,7 @@
     </div>
 
     <!-- ---- Now You See That ---- -->
-    <div class="pub selected" id="pub-nyst">
+    <div class="pub selected" id="pub-nyst" data-category="locomotion">
       <div class="pub-thumb">
         <video muted loop playsinline preload="none"
                data-src="https://hellod035.github.io/Now_You_See_That/web/static/videos/multi_scene_parkour_1.mp4"></video>
@@ -219,7 +235,7 @@
     </div>
 
     <!-- ---- CoLA-Flow ---- -->
-    <div class="pub selected" id="pub-cola">
+    <div class="pub selected" id="pub-cola" data-category="manipulation">
       <div class="pub-thumb"><img src="assets/images/colaflow_arch.jpg" alt="CoLA-Flow Policy"></div>
       <div class="pub-body">
         <a class="pub-title" href="https://arxiv.org/abs/2601.23087">CoLA-Flow Policy: Temporally Coherent Imitation Learning via Continuous Latent Action Flow Matching for Robotic Manipulation</a>
@@ -237,7 +253,7 @@
     </div>
 
     <!-- ---- Dynamic Task-Scaling (TIE 2026) ---- -->
-    <div class="pub">
+    <div class="pub" data-category="motion-planning">
       <div class="pub-thumb"><img src="assets/images/taskscaling_fig.jpg" alt="Dynamic Task-Scaling framework"></div>
       <div class="pub-body">
         <a class="pub-title" href="https://doi.org/10.1109/TIE.2025.3610739">Achieving Safety-Aware and Efficient Robot Motion via Dynamic Task-Scaling: From the Null-Space Control Perspective</a>
@@ -258,7 +274,7 @@
     </div>
 
     <!-- ---- ULC ---- -->
-    <div class="pub selected" id="pub-ulc">
+    <div class="pub selected" id="pub-ulc" data-category="locomotion manipulation">
       <div class="pub-thumb">
         <video muted loop playsinline preload="none"
                data-src="https://hellod035.github.io/ULC/static/videos/pick_doll.mp4"></video>
@@ -284,7 +300,7 @@
     </div>
 
     <!-- ---- Enhancing Safety (RA-L 2025) ---- -->
-    <div class="pub">
+    <div class="pub" data-category="motion-planning">
       <div class="pub-thumb"><img src="assets/images/ral2025_fig.jpg" alt="Accelerated motion generation framework"></div>
       <div class="pub-body">
         <a class="pub-title" href="https://doi.org/10.1109/LRA.2025.3579633">Enhancing Safety and Manipulability of Redundant Manipulators: Accelerated Motion Generation in Dynamic Environments</a>
@@ -305,7 +321,7 @@
     </div>
 
     <!-- ---- Perceptive Locomotion (IROS 2025) ---- -->
-    <div class="pub selected" id="pub-perceptive">
+    <div class="pub selected" id="pub-perceptive" data-category="locomotion">
       <div class="pub-thumb">
         <img src="assets/images/perceptive_teaser.jpg" alt="Perceptive humanoid locomotion teaser">
       </div>
@@ -330,7 +346,7 @@
     </div>
 
     <!-- ---- WMR ---- -->
-    <div class="pub selected" id="pub-wmr">
+    <div class="pub selected" id="pub-wmr" data-category="locomotion">
       <div class="pub-thumb">
         <img src="assets/images/wmr_method.jpg" alt="World Model Reconstruction teaser">
       </div>
@@ -353,7 +369,7 @@
     </div>
 
     <!-- ---- Motion Generation Around Obstacles (TIE 2025) ---- -->
-    <div class="pub">
+    <div class="pub" data-category="motion-planning">
       <div class="pub-thumb"><img src="assets/images/tie2025_fig.jpg" alt="Sampling-based planner trajectories"></div>
       <div class="pub-body">
         <a class="pub-title" href="https://doi.org/10.1109/TIE.2025.3539387">Motion Generation Around Obstacles: A Multidimensional Sampling-Based Planner</a>
@@ -374,7 +390,7 @@
     </div>
 
     <!-- ---- Collision-Free Scheme (ICIRA 2024) ---- -->
-    <div class="pub">
+    <div class="pub" data-category="motion-planning">
       <div class="pub-thumb"><img src="assets/images/icira2024_fig.jpg" alt="Collision-free scheme simulation"></div>
       <div class="pub-body">
         <a class="pub-title" href="https://doi.org/10.1007/978-981-96-0795-2_3">A General Collision-Free Scheme for Redundant Manipulators</a>
@@ -489,36 +505,66 @@
     });
   })();
 
-  // Keep recent publications visible and reveal older ones on request or when
-  // a link points to a publication in the collapsed portion.
-  (function () {
-    var section = document.getElementById('publications');
-    var wrap = section && section.querySelector('.publications-toggle');
-    if (!section || !wrap) return;
+  // Filter projects by company and publications by research area. Multi-area
+  // papers use space-separated categories. Without JS, all entries stay visible.
+  function initFilters(sectionId, previewLimit) {
+    var section = document.getElementById(sectionId);
+    var controls = section && section.querySelector('.section-controls');
+    if (!controls) return;
     var items = Array.prototype.slice.call(section.querySelectorAll(':scope > .pub'));
-    var extra = items.slice(5);
-    if (!extra.length) return;
-    var button = wrap.querySelector('button');
+    var filters = Array.prototype.slice.call(controls.querySelectorAll('[data-filter]'));
+    var status = controls.querySelector('.filter-status');
+    var wrap = section.querySelector('.publications-toggle');
+    var button = wrap && wrap.querySelector('button');
+    var category = 'all';
     var open = false;
-    function apply() {
-      extra.forEach(function (item) { item.hidden = !open; });
-      button.textContent = open ? 'Show fewer publications' : 'Show all publications';
-      button.setAttribute('aria-expanded', String(open));
+
+    function matches(item) {
+      return category === 'all' || (item.dataset.category || '').split(/\s+/).indexOf(category) !== -1;
     }
+
+    function apply() {
+      var matching = items.filter(matches);
+      var collapsed = previewLimit && category === 'all' && !open;
+      var visible = collapsed ? matching.slice(0, previewLimit) : matching;
+      items.forEach(function (item) { item.hidden = visible.indexOf(item) === -1; });
+      filters.forEach(function (filter) {
+        filter.setAttribute('aria-pressed', String(filter.dataset.filter === category));
+      });
+      status.textContent = 'Showing ' + visible.length +
+        (visible.length < matching.length ? ' of ' + matching.length : '') + ' ' +
+        (matching.length === 1 ? sectionId.slice(0, -1) : sectionId);
+      if (wrap) {
+        wrap.hidden = category !== 'all' || matching.length <= previewLimit;
+        button.textContent = open ? 'Show fewer publications' : 'Show all publications';
+        button.setAttribute('aria-expanded', String(open));
+      }
+    }
+
+    // Reveal linked entries even when a category filter or the preview hides them.
     function revealTarget(hash) {
       var target = document.getElementById(hash.slice(1));
-      if (!target || !extra.some(function (item) { return item === target || item.contains(target); })) return false;
-      if (open) return false;
-      open = true;
+      var item = target && items.find(function (entry) { return entry === target || entry.contains(target); });
+      if (!item || !item.hidden) return false;
+      if (!matches(item)) category = 'all';
+      if (category === 'all') open = true;
       apply();
       return true;
     }
-    wrap.hidden = false;
+
+    controls.hidden = false;
+    filters.forEach(function (filter) {
+      filter.addEventListener('click', function () {
+        category = filter.dataset.filter;
+        open = false;
+        apply();
+      });
+    });
+    if (button) button.addEventListener('click', function () { open = !open; apply(); });
     apply();
     if (location.hash && revealTarget(location.hash)) {
       document.getElementById(location.hash.slice(1)).scrollIntoView();
     }
-    button.addEventListener('click', function () { open = !open; apply(); });
     document.addEventListener('click', function (event) {
       var link = event.target.closest('a[href^="#"]');
       if (link) revealTarget(link.getAttribute('href'));
@@ -528,7 +574,9 @@
         document.getElementById(location.hash.slice(1)).scrollIntoView();
       }
     });
-  })();
+  }
+  initFilters('projects');
+  initFilters('publications', 5);
 
   // Contact links copy their address instead of navigating; without clipboard
   // access they fall back to revealing it.
